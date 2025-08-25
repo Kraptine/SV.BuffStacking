@@ -1,0 +1,10 @@
+{
+  "Name": "BuffStacking",
+  "Author": "Kraptine",
+  "Version": "1.0.0",
+  "Description": "An another mod to do buff stacking food and drinks",
+  "UniqueID": "Kraptine.BuffStacking",
+  "EntryDll": "Multiple Buffs.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
